@@ -134,6 +134,7 @@ The AI uses a heuristic evaluation function considering:
 ├── visualizer.py        # Pygame visualization
 ├── main.py              # Main entry point
 ├── requirements.txt     # Python dependencies
+├── LICENSE              # MIT license
 └── README.md            # This file
 ```
 
@@ -148,7 +149,7 @@ The AI uses a heuristic evaluation function considering:
 
 ### 📝 License
 
-MIT License
+[MIT License](LICENSE)
 
 ### 🤝 Contributing
 
@@ -285,6 +286,7 @@ AI使用启发式评估函数评估棋盘状态，考虑以下因素：
 ├── visualizer.py        # Pygame可视化界面
 ├── main.py              # 主程序入口
 ├── requirements.txt     # Python依赖
+├── LICENSE              # MIT 许可证
 └── README.md            # 本文件
 ```
 
@@ -299,7 +301,7 @@ AI使用启发式评估函数评估棋盘状态，考虑以下因素：
 
 ### 📝 许可证
 
-MIT License
+[MIT License](LICENSE)
 
 ### 🤝 贡献
 
