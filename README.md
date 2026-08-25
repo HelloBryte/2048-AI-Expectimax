@@ -3,6 +3,10 @@
 
 [English](#english) | [中文](#chinese)
 
+![Python](https://img.shields.io/badge/python-3.9%2B-blue)
+![Pygame](https://img.shields.io/badge/pygame-2.6.1-green)
+![Algorithm](https://img.shields.io/badge/algorithm-Expectimax-orange)
+
 ---
 
 <a name="english"></a>
@@ -149,6 +153,10 @@ The AI uses a heuristic evaluation function considering:
 ### 📝 License
 
 MIT License
+
+### 👤 Author
+
+**Bryte** ([@HelloBryte](https://github.com/HelloBryte))
 
 ### 🤝 Contributing
 
@@ -300,6 +308,10 @@ AI使用启发式评估函数评估棋盘状态，考虑以下因素：
 ### 📝 许可证
 
 MIT License
+
+### 👤 作者
+
+**Bryte** ([@HelloBryte](https://github.com/HelloBryte))
 
 ### 🤝 贡献
 
