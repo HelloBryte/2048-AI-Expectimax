@@ -1,6 +1,8 @@
 # 2048 AI Game - Expectimax Algorithm
 # 2048 AI游戏 - 期望最大化算法
 
+[![CI](https://github.com/HelloBryte/2048-AI-Expectimax/actions/workflows/ci.yml/badge.svg)](https://github.com/HelloBryte/2048-AI-Expectimax/actions/workflows/ci.yml)
+
 [English](#english) | [中文](#chinese)
 
 ---
