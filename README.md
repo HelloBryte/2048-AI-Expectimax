@@ -124,6 +124,14 @@ The AI uses a heuristic evaluation function considering:
 - ✅ Average 2-5 minutes per game
 - ✅ Decision time: 0.1-0.5s per move
 
+### ✅ Running Tests
+
+Unit tests for the core game logic use only the standard library (no extra dependencies):
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ### 📁 Project Structure
 
 ```
@@ -133,6 +141,7 @@ The AI uses a heuristic evaluation function considering:
 ├── weight_optimizer.py  # Genetic algorithm optimizer
 ├── visualizer.py        # Pygame visualization
 ├── main.py              # Main entry point
+├── tests/               # Unit tests
 ├── requirements.txt     # Python dependencies
 └── README.md            # This file
 ```
@@ -275,6 +284,14 @@ AI使用启发式评估函数评估棋盘状态，考虑以下因素：
 - ✅ 平均2-5分钟完成一局
 - ✅ 每步决策时间：0.1-0.5秒
 
+### ✅ 运行测试
+
+游戏核心逻辑的单元测试仅使用标准库，无需额外依赖：
+
+```bash
+python -m unittest discover -s tests -v
+```
+
 ### 📁 项目结构
 
 ```
@@ -284,6 +301,7 @@ AI使用启发式评估函数评估棋盘状态，考虑以下因素：
 ├── weight_optimizer.py  # 遗传算法优化器
 ├── visualizer.py        # Pygame可视化界面
 ├── main.py              # 主程序入口
+├── tests/               # 单元测试
 ├── requirements.txt     # Python依赖
 └── README.md            # 本文件
 ```
